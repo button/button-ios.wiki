@@ -1,1 +1,1 @@
-Welcome to the button-ios wiki!
+[Adding the Button Framework and Bundle to your project](https://github.com/usebutton/button-ios/wiki/Adding-the-Button-Framework-and-Bundle-to-your-project)
