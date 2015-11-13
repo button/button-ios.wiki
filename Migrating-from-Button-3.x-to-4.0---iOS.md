@@ -6,8 +6,9 @@ These two changes are:
 
 - There’s now a way to determine whether a given Button will display an action when passed specific context. This has previously been private functionality which if you used, you will have to make some changes to.
 
-iOS Update steps
-Preparing a Button for display
+
+####Preparing a Button for display
+
 The method for preparing a Button for display has changed from `prepareForDisplayWithContext:completion:` to `prepareWithContext:completion:` and now takes a strongly typed `BTNContext` object.
 
 e.g.
@@ -25,7 +26,9 @@ BTNContext *buttonContext    = [BTNContext contextWithSubjectLocation:subjectLoc
 [self.button prepareWithContext:buttonContext completion:NULL];
 ```
 
-Determining whether a Button will display
+
+####Determining whether a Button will display
+
 This is a newly-added public method, but has been used privately by some partners for a while. There is now a `willDisplayButtonWithId:context:completion:` method which will let you know ahead of time whether a Button will display. In this way, you will be able to only show the Button when you are confident that it will populate in cases where it negatively effects your UI to remove it later.
 
 Note: `BTNRideService` is now deprecated and you should update any uses to use `willDisplayButtonWithId:context:completion:`.
@@ -37,6 +40,7 @@ Example usage:
  }];
 ```
 
+#### Requesting Permissions
 `BTNLocationManager` is no longer public
 If you were using
 `+[BTNLocationManager allowButtonToRequestLocationPermission:]`, 
