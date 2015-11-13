@@ -1,5 +1,3 @@
-##Migrating from Button 3.x to 4.0 - iOS
-
 In the Button iOS SDK v4.0, there are a few changes which mean you’ll have to modify the code you use to prepare and display a Button.
 
 These two changes are:
