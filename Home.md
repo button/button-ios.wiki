@@ -1,2 +1,2 @@
-[Adding the Button Framework and Bundle to your project](https://github.com/usebutton/button-ios/wiki/Adding-the-Button-Framework-and-Bundle-to-your-project)
-[Migrating from Button 3.x to 4.0 - iOS](https://github.com/usebutton/button-ios/wiki/Migrating-from-Button-3.x-to-4.0---iOS)
+* [Adding the Button Framework and Bundle to your project](https://github.com/usebutton/button-ios/wiki/Adding-the-Button-Framework-and-Bundle-to-your-project)
+* [Migrating from Button 3.x to 4.0 - iOS](https://github.com/usebutton/button-ios/wiki/Migrating-from-Button-3.x-to-4.0---iOS)
