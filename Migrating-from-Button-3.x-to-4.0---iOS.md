@@ -41,8 +41,14 @@ Example usage:
 ```
 
 #### Requesting Permissions
-`BTNLocationManager` is no longer public
-If you were using
-`+[BTNLocationManager allowButtonToRequestLocationPermission:]`, 
-you should now call
-`+[Button allowButtonToRequestLocationPermission:]` instead.
+`BTNLocationManager` is no longer public.
+
+If you are using:
+```objc
++[BTNLocationManager allowButtonToRequestLocationPermission:]
+``` 
+you should now call:
+```objc
++[Button allowButtonToRequestLocationPermission:]
+```
+Learn more about allowing Button to request [location permissions](https://www.usebutton.com/developers/ios-guide/#requesting-permissions).
