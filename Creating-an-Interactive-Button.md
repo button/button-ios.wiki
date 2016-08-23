@@ -1,5 +1,3 @@
-# Creating an Interactive Button
-
 ## In Interface Builder
 
 Drag a view into the desired position in your storyboard or xib file in Interface Builder.  The view will need to have a minimum height of 82pt and should be the full width of the screen. In the inspector, change the class of the view to `BTNInteractiveButton` and connect an outlet to your view controller class or similar where you can access it in code. You can adjust the look via the [Visual Customization](#visual-customization) properties.
