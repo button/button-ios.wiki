@@ -1,4 +1,4 @@
-##Adding the Button Framework and Bundle to your project
+## Adding the Button Framework and Bundle to your project
 
 #### 1. Get latest release
 Start by downloading the [latest Button framework](https://github.com/usebutton/button-ios/releases/latest)
