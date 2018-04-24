@@ -8,7 +8,7 @@ As part of the move from a single to multiple cards, we’ve made a few small br
 |          |                                    | 
 | -------- | ------------------------------------------- | 
 | **From** | `checkout.setActiveCard(nil)`               | 
-| **To**   | `checkout.cardList().removeCardForKey(key)` | 
+| **To**   | `checkout.cardList().removeCard(forKey: key)` | 
 
 *Note:  A* `*key*` *is a unique identifier for a card that can be any comparable object (e.g. a string)*
 
