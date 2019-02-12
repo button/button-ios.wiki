@@ -12,5 +12,5 @@ Drag `Button.framework` and `Button.bundle` into your project and make sure to c
 In your target's build settings, you'll need to pass the `-ObjC` flag to “Other Linker Flags”. This ensures that the Button SDK categories get linked into your app. <br/>
 <img src="https://cloud.githubusercontent.com/assets/1057077/10678668/d848abd8-78e1-11e5-91eb-08eba5b9c73b.gif" width="70%" alt="pass-objc-flag" />
 
-#### 4. Set up your Button
-You should now have the Button framework and bundle properly added to your project. Continue the integration guide that sent you here to finish setting up your Button.
+#### 4. Set up Button
+You should now have the Button framework and bundle properly added to your project. Continue with the [integration guide](https://developer.usebutton.com/guides/publishers/ios/button-publisher-integration-guide).
